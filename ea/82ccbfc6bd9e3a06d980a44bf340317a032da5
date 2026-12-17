@@ -1,0 +1,28 @@
+native/crates/app/src/workbench/scm_view/tests.rs
+  s_82c29b6d359017::t_b9bd307f42963d 300
+  s_82c29b6d359017::t_b0dc4733671bdc 306,308,310,314,320,322,324
+  s_82c29b6d359017::t_8b34367f136e03 316,318
+  s_82c29b6d359017::t_47cc1aeab95e55 278-299,301-305,307,309,311-313,315,317,319,321,323,325-327
+native/crates/app/src/workbench/scm_view.rs
+  s_82c29b6d359017::t_2344360a5bd76a 751,757-759,776-778,1172,1204
+port/ledger/units/workbench-contrib.md
+  s_82c29b6d359017::t_8317574be3067b 79
+native/crates/app/src/workbench/input_box_view.rs
+  s_82c29b6d359017::t_2344360a5bd76a 11-12,107,121-122,150-153,821-822,881,884-893,912,914-937
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ea82ccbfc6bd9e3a06d980a44bf340317a032da5",
+  "prompts": {},
+  "sessions": {
+    "s_82c29b6d359017": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7cfd3df1ffe8hrP3FMMrNnWBN",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "omarhassanelesawy <omarhassanelesawy@gmail.com>"
+    }
+  }
+}
