@@ -1,0 +1,31 @@
+native/crates/app/src/workbench/notebook_editor/tests.rs
+  s_82c29b6d359017::t_2d92cf6ea9a94b 168-189
+port/ledger/units/mainthread.md
+  s_82c29b6d359017::t_2fc74e37bb097d 46
+native/crates/app/src/workbench/notebooks.rs
+  s_82c29b6d359017::t_ffd43c445a2d84 12,384-385
+  s_82c29b6d359017::t_45132d7654f3cb 386,405
+native/crates/app/src/notebook.rs
+  s_82c29b6d359017::t_ffd43c445a2d84 280-284
+native/crates/app/src/notebook/tests.rs
+  s_82c29b6d359017::t_2d92cf6ea9a94b 77-84
+  s_82c29b6d359017::t_da9ab122ffe3e1 76
+native/crates/app/src/host_sync.rs
+  s_82c29b6d359017::t_ffd43c445a2d84 388
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "68a6e323a6662e57682423c85133859367dea437",
+  "prompts": {},
+  "sessions": {
+    "s_82c29b6d359017": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7cfd3df1ffe8hrP3FMMrNnWBN",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "omarhassanelesawy <omarhassanelesawy@gmail.com>"
+    }
+  }
+}
