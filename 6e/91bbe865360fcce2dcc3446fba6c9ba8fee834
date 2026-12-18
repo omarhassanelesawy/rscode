@@ -1,0 +1,665 @@
+site/src/branding.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 40-41
+native/crates/app/src/workbench/custom_documents/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 417-619
+native/crates/exthost/src/exit_tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 1-297
+native/crates/config/src/external_terminal.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 1-88
+.agents/skills/port-crew/SKILL.md
+  s_82c29b6d359017::t_c3912c522d4ac4 8,16,22,29
+native/crates/app/src/terminal/keys.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 18-20,23-28
+native/crates/app/src/workbench/extension_editor.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 174-179,186,487,904-941
+  s_82c29b6d359017::t_655f3abaf14117 942
+.agents/profiles/architect.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-13
+native/crates/app/src/workbench/find_widget/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 203-233
+port/extensions/language-pack-id/translations/main.i18n.json
+  s_82c29b6d359017::t_c3912c522d4ac4 1-8593
+.github/workflows/labeler.yml
+  s_82c29b6d359017::t_c3912c522d4ac4 1-31
+site/PRODUCT.md
+  s_82c29b6d359017::t_c3912c522d4ac4 34,47
+rscode-first-prompt.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-92
+port/tools/generate/gen-icon-registry.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 3,54-55
+.github/workflows/linux.yml
+  s_82c29b6d359017::t_c3912c522d4ac4 18,24-25,27-31,33,38,41,52,59,91,97,99-101,103,105,108
+native/crates/app/src/editor/comment/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 277
+native/crates/app/src/workbench/keyboard/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 140-165
+native/Cargo.toml
+  s_82c29b6d359017::t_c3912c522d4ac4 48
+native/crates/app/src/workbench/explorer_actions.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 1761-1781
+native/crates/app/src/workbench/timeline_view.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 597,601,605,632,671
+native/crates/ghostty_vt/src/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 11-14,137-229
+native/crates/app/src/commands.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 182,187
+native/crates/app/src/workbench/open_editors_view.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 331-340,346,399,421,430-433,436,463
+native/crates/app/src/workbench/view_visibility.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 105,108
+native/crates/app/src/editor/view.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 147-148,150,390-397
+  s_82c29b6d359017::t_d9dc47c334a441 398-399
+port/tools/extensions/edit-context-check
+  s_82c29b6d359017::t_c3912c522d4ac4 47-48
+port/tools/build/fetch-builtin-extensions
+  s_82c29b6d359017::t_c3912c522d4ac4 19,26-34,47-52
+  s_82c29b6d359017::t_baad68f6096b94 53
+.github/actions/setup/test-packages.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 1-28
+native/crates/app/src/workbench/view_containers.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 98-112,189-191,195-202,206,210-213,486,489,495,523
+port/assets/translation.svg
+  s_82c29b6d359017::t_c3912c522d4ac4 2-3,14,16,21,25,29,33,37,41,45,49,53,57,61,65,69-70,73-74,77-81
+port/product.json
+  s_82c29b6d359017::t_c3912c522d4ac4 13
+native/crates/app/src/launch.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 1,30-35,38-62,64-72,110-112,196-228,253-254
+native/crates/app/src/workbench/extension_host_restart.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 3-6,26-36,38-44,140-142,256-257,266,271-301
+  s_82c29b6d359017::t_622b75c0971b9c 302
+port/results/project/benchmark.md
+  s_82c29b6d359017::t_c3912c522d4ac4 3-58
+.agents/README.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-61
+native/crates/app/src/workbench/host_requests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 537
+native/crates/app/src/app_icon/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 37-49
+native/crates/app/src/workbench/paste_edits/drop.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 135-139,142-146,171-186
+  s_82c29b6d359017::t_f3ac9700202542 187
+native/crates/app/src/languages.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 76-77,128,131,134,137,140,143,147-151,345-349,446,449,453-462,464,468,547-575,668-696
+native/crates/config/src/registry.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 11,82-83,163-172,268,292,309,331,518,520,542-543,547,574
+native/crates/app/src/workbench/release_notes.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 76,154-158,164,242-254
+  s_82c29b6d359017::t_97a16367bb6335 255
+native/crates/app/src/workbench/code_lens.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 77-86,88-89,106,224,233-235,279,593
+port/tools/macos/dmg.py
+  s_82c29b6d359017::t_c3912c522d4ac4 9-13
+native/crates/app/src/workbench/editor_view/diff_editor_view/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 597-644
+port/tools/linux/test-appimage
+  s_82c29b6d359017::t_c3912c522d4ac4 1-21
+native/crates/app/src/workbench/exception_widget.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 14,58,98,105-133
+native/crates/app/src/workbench/extension_features/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 189-202
+.github/RELEASE_TEMPLATE.md
+  s_82c29b6d359017::t_c3912c522d4ac4 18
+port/ledger/done.md
+  s_82c29b6d359017::t_c3912c522d4ac4 113
+.github/workflows/ci.yml
+  s_82c29b6d359017::t_c3912c522d4ac4 38-39,43-44,153,172
+native/crates/app/src/workbench/text_files.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 801
+docs/editor.md
+  s_82c29b6d359017::t_c3912c522d4ac4 19
+native/crates/app/src/debug/session.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 519
+.agents/profiles/developer.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-11
+native/crates/app/src/workbench/editor_groups/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 234-252,836-839,957-980,982
+  s_82c29b6d359017::t_407dbc458e89e4 981
+native/crates/app/src/workbench/terminal_notifications.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 35-43,68,129-131
+native/crates/app/src/workbench/scm_actions.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 167,170-172,375-376,378-385
+native/crates/app/src/workbench/search_list.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 51
+port/ledger/units/workbench-contrib.md
+  s_82c29b6d359017::t_be7b60afc923d4 79
+  s_82c29b6d359017::t_c3912c522d4ac4 21,23-24,32,39,47,70,81,94,100-101,104
+native/crates/exthost/src/bin/exthost-probe.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 138
+native/crates/app/src/workbench/problems_view.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 316,318-319,537,1155-1170,1222-1223,1251
+native/crates/app/src/workbench/context_menu.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 52-54,70-71,173,452,465-471,474-476
+native/crates/app/src/workbench/debug_console/repl_suggest/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 100-111
+native/crates/app/src/workbench/terminal_view/grid.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 6,26,42,44,56,86,105,164,168,210,229,270-314,375,390,405-407,412-418,432-531,631,633-638,643-646,648,650-653,658-666,715-817
+native/crates/app/src/host_sync.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 388
+native/crates/app/src/workbench/terminal_links.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 761
+.agents/skills/rscode-team/agents/openai.yaml
+  s_82c29b6d359017::t_c3912c522d4ac4 1-4
+port/ledger/units/workbench-parts.md
+  s_82c29b6d359017::t_c3912c522d4ac4 20
+port/ledger/units/workbench-services.md
+  s_82c29b6d359017::t_c3912c522d4ac4 38,49,68,87
+native/crates/app/src/keybindings/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 632-641
+.agents/workflows/plan.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-16
+CONTRIBUTING.md
+  s_82c29b6d359017::t_c3912c522d4ac4 3,7-9
+.agents/workflows/implement.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-8
+native/crates/app/src/workbench/side_bar.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 109,112,114,117
+docs/README.md
+  s_82c29b6d359017::t_c3912c522d4ac4 14
+native/crates/app/src/workbench/host_requests/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 61-72
+docs/files-and-search.md
+  s_82c29b6d359017::t_c3912c522d4ac4 56
+native/crates/app/src/workbench/code_lens/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 223-250
+docs/webviews.md
+  s_82c29b6d359017::t_c3912c522d4ac4 42,76,93
+native/crates/app/src/workbench/hover/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 1084,1086-1087,1089-1091
+port/results/releases/v1.151.0.4.svg
+  s_82c29b6d359017::t_c3912c522d4ac4 1-100
+native/crates/app/src/workbench/external_terminal/windows.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 1-134
+docs/memory-safety.md
+  s_82c29b6d359017::t_c3912c522d4ac4 64-65,76,81,86
+native/crates/app/src/workbench/search_actions/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 17-18,273-298
+  s_82c29b6d359017::t_883fabda68dbe7 299-301
+native/crates/app/src/workbench/terminal_view.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 5,8,19,27,31,38-39,59-61,66-84,87-88,101-103,114-117,120-121,146-147,159-160,181-187,249-252,259-260,268,276-278,280,296,304,371-386,389-391,393-399,410-414,427-429,434-441,451,458-499,510,512-517,524-529,549-553,558,560,629,631,707-708,717-720,744-778,785,794,811-812,819-821,938-940,947,961-962,964,1117,1123,1126-1127,1133,1138,1145-1147,1153,1157-1161,1174,1186-1188,1191-1192,1195,1217,1220-1236,1246-1258,1264,1266,1305,1309,1312,1630-1645,1667-1673,1715-1716,1718-1719,1722-1723,1726-1727,1774,1781,1783-1796,1864-1865,1867,1869-1961,2142,2146,2153-2157,2162-2176,2179,2194-2204,2217,2231,2235-2238,2247,2257,2299-2301,2308-2310,2318-2323,2352,2366,2368,2421-2440,2447-2455,2470-2471,2498,2502,2508-2509,2516-2519,2533,2551-2565,2567-2569,2592-2596,2604-2607,2609-2630,2648-2673,2675-2678,2683-2712,2714-2715,2720,2722,2752-2774,2810-2824
+native/crates/app/src/extension_host_start.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 99,101,107-109,199,234,270-271,275-279,284-285
+  s_82c29b6d359017::t_ab0450cf5a68a0 286
+native/crates/app/src/workbench/input_box_view.rs
+  s_82c29b6d359017::t_fe6d1e6fcaf57e 12,950-954,956
+  s_82c29b6d359017::t_c3912c522d4ac4 20,187-205,333,609-616
+native/crates/app/src/workbench/tree_view.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 46-47,252-267,289-290,835-836,843,1067-1072
+  s_82c29b6d359017::t_08272d82d73fda 1073
+port/tools/package/app-files.test.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 2,6,62-105
+port/ledger/units/editor-contrib.md
+  s_82c29b6d359017::t_c3912c522d4ac4 20,62
+port/tools/linux/bundle-appimage
+  s_82c29b6d359017::t_c3912c522d4ac4 1-77
+native/crates/app/src/workbench/editor_view/font_info/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 17,20-21,24,27-79
+native/crates/app/src/workbench/document_highlights.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 57-67
+port/tools/package/shipped-files.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 6,37-49,51-52,62
+native/crates/app/src/workbench/hover.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 55-57
+docs/terminal.md
+  s_82c29b6d359017::t_c3912c522d4ac4 34,38-39,41,44,82
+.agents/workflows/review.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-18
+native/crates/app/src/workbench/notebooks.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 12,384-386,405
+native/crates/app/src/menus/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 478-479,508-521
+port/tools/ci/docs-check.test.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 61-82
+.agents/skills/pr/SKILL.md
+  s_82c29b6d359017::t_c3912c522d4ac4 12,17,24-29,74,103
+.agents/profiles/developer-tester.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-13
+native/crates/app/src/workbench/terminal_editor/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 538-540,546,942-977,1026-1297,1325-1387,1389
+  s_82c29b6d359017::t_ca78e9ce3e0efe 1388
+port/ledger.md
+  s_82c29b6d359017::t_c3912c522d4ac4 36
+.agents/profiles/tester.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-13
+native/crates/app/src/workbench/terminal_host.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 14,241-242,244-247,249-258,268-275,291
+.agents/profiles/director.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-43
+native/crates/app/src/terminal/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 8-9,53-57,69-281,292-296,306-307,310-314,326,330,354-358,386-390,612,616-646
+native/crates/app/src/notebook.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 280-284
+native/crates/app/src/workbench/view_locations/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 52-54,80-81,272,523,795-798
+port/extensions/dotenv-intellisense/extension.test.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 1-108
+native/crates/app/src/workbench/terminal_view/ime.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 1-5,14-51,57-58,70-83,109-111,116-129,133-134,137,139-150,157-159,164-194,196,199-247,254-257,278-279,284-285,288,290-293,296,356-766
+native/crates/app/src/terminal.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 19,34,42,100-101,145-163,205-206,213,237,263-266,273-274,279,281,286,289,298-312,315-316,319-321,379,384,413,418,492-493,503,509,566-573,575,586,601,613-614,625-626,640-656,671,675-677,679-682,712-716,752,754,768,885-893
+  s_82c29b6d359017::t_120a511431ae94 894
+port/notes.md
+  s_82c29b6d359017::t_c3912c522d4ac4 29,318,525,619,661-662,665,670,696-697,704,853,858,910,955,957,1102-1103,1114-1116,1168,1197,1233,1349,1355,1358,1642-1649
+.github/labeler.yml
+  s_82c29b6d359017::t_c3912c522d4ac4 1-340
+native/crates/app/src/product_icons.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 5-7,39-41,49-75,105,117-118,126,128,132-246,277-278,287-411
+native/crates/app/src/workbench/editor_view/font_info.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 8,119-203,208-253,259,264-290
+native/crates/app/src/workbench/terminal_view/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 26-34,87,131-341,388-441,560-840,1039-1447
+native/crates/app/src/workbench/external_terminal.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 1-3,5,7,12,23,33,61-87,89-106,108-191,193-200,203-204,206-231,233-241,243,245-259,261,270-370,373-376,381-425
+native/crates/app/src/workbench/notebook_status_bar.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 253-254,259
+port/assets/coverage.svg
+  s_82c29b6d359017::t_c3912c522d4ac4 2-3,14,16-17,24-25,32-33
+port/tools/package/shipped-files.test.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 1-22
+native/crates/app/src/workbench/settings_editor_view/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 34-46,495-541
+.github/workflows/issue-labels.yml
+  s_82c29b6d359017::t_c3912c522d4ac4 45,47-48,58-97
+  s_82c29b6d359017::t_6067038300631c 98-104
+native/crates/app/src/commands/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 235-257
+.github/ISSUE_TEMPLATE/bug_report.yml
+  s_82c29b6d359017::t_c3912c522d4ac4 42-43,59,64-94
+native/crates/app/src/editor/word_wrap/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 374-384,456-468
+docs/agents/triage-labels.md
+  s_82c29b6d359017::t_c3912c522d4ac4 15-17
+native/crates/app/src/workbench/disassembly_view.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 491-492,495-500,530-544
+  s_82c29b6d359017::t_9dff77527818b2 545
+native/crates/app/src/terminal/pty.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 2,20-21,25-26,42-43,49,70,74-90,93,95,97-98,101,103-105,107-119,121-122,125-129,140-144,172,219-225,229,234-252,276-283,333-341
+  s_82c29b6d359017::t_996c2aa3d6560b 342
+port/tools/linux/package-linux
+  s_82c29b6d359017::t_c3912c522d4ac4 78-85,98
+native/crates/files/src/watcher.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 141,145-155,180-193,236-238,290-292,328-330,337-339,342,355,362-376,431,434-436,443-445,699-702,720-724,816-820,1556-1586,1668-1674,1676
+port/tools/linux/AppRun.test.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 2,18,21,86-93
+  s_82c29b6d359017::t_0373ab227b6b1b 94
+nix/release.json
+  s_82c29b6d359017::t_c3912c522d4ac4 3-4,6
+native/crates/app/src/webview.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 661
+native/crates/app/src/terminal/injection.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 7-8
+port/extensions/language-pack-id/pack.test.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 1-42
+native/crates/app/src/workbench/url_actions.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 60,179-196
+  s_82c29b6d359017::t_aee7ed28dc8a37 197-198
+.github/actions/setup/action.yml
+  s_82c29b6d359017::t_c3912c522d4ac4 2,14,37-39,41,49,110-111,113,117-119,121-122,125-130,132
+native/crates/app/src/product.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 51
+native/crates/app/src/main_thread_github.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 29,47-48,99-125
+  s_82c29b6d359017::t_3cde214ea87098 126
+native/crates/app/src/workbench/host.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 8,105-114
+native/crates/app/src/workbench/language_detection.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 63,212,230-234,295-324
+native/crates/app/src/workbench/extension_host_restart/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 212-314
+port/tools/package/app-files.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 5,8-9,128,137,178-185,234-244,247-249
+port/ledger/units/extensions.md
+  s_82c29b6d359017::t_c3912c522d4ac4 95
+native/crates/app/src/workbench/process_explorer.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 121,382,390,426
+port/tools/linux/AppRun
+  s_82c29b6d359017::t_c3912c522d4ac4 2,6-28
+native/crates/app/src/workbench/lifecycle.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 35
+native/crates/app/src/workbench/testing_results/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 106,111-139
+  s_82c29b6d359017::t_8ff92cbd22eeb8 140-141
+native/crates/app/src/workbench/comments_view.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 692-695
+native/crates/app/src/workbench/scm_view.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 716-717,776-779
+  s_82c29b6d359017::t_7fb1f0b4ae2923 780-781
+port/tools/macos/release-dmg
+  s_82c29b6d359017::t_c3912c522d4ac4 1-32
+docs/platform.md
+  s_82c29b6d359017::t_c3912c522d4ac4 64,68-70
+  s_82c29b6d359017::t_98b00be32bc5e3 71
+native/crates/app/src/editor.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 1719-1720,1725-1727,1867-1868,1870-1871,2054-2066
+  s_82c29b6d359017::t_aeb6c9f2a90cb0 2067-2068
+native/crates/app/src/workbench/task_service.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 425,428,433-435,438-443,1355-1398
+  s_82c29b6d359017::t_97b8c47354751d 1399
+native/crates/app/src/editor/word_wrap.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 493-494,496,726,737-739
+  s_82c29b6d359017::t_ff93e4468bfbce 740
+native/crates/app/src/workbench/terminal_view/tabs_sash.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 1-269
+native/crates/app/src/workbench/preferences/edit_setting.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 277-280
+.github/workflows/macos.yml
+  s_82c29b6d359017::t_c3912c522d4ac4 97-121
+port/tools/checks/app-smoke
+  s_82c29b6d359017::t_c3912c522d4ac4 33-35,37-40,42-43
+native/crates/app/src/main.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 250-251,334-337,386-393,631
+native/crates/app/src/workbench/scm_view/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 122-138,385-449,463,481
+  s_fb00d28da9969e::t_8ff1f01e70b830 338-340
+native/crates/app/src/workbench/terminal_editor.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 180-229,245-246,248,251,283,294-299,341-342,345-346,350,358-364
+native/crates/app/src/keybindings.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 954-957
+native/crates/app/src/workbench/open_editors_view/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 109-159
+native/crates/app/src/workbench/snippet_actions.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 12,72-75,78-79,81-105,108-161,544-551
+  s_82c29b6d359017::t_d8c247b06327a4 552-553
+port/ledger/units/mainthread.md
+  s_82c29b6d359017::t_c3912c522d4ac4 9,33,46,85
+native/crates/app/src/workbench/action_widget.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 438
+site/src/routes/index.tsx
+  s_82c29b6d359017::t_c3912c522d4ac4 167
+native/crates/app/src/codicons.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 44-50,56,116,120
+native/crates/storage/Cargo.toml
+  s_82c29b6d359017::t_c3912c522d4ac4 10-13
+native/crates/app/src/workbench/unusual_line_terminators.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 15-24,88,91
+port/ledger/units/platform.md
+  s_82c29b6d359017::t_c3912c522d4ac4 45,94
+.agents/workflows/resume.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-10
+native/crates/app/src/workbench/custom_editor_outline/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 142-146
+native/crates/app/src/cli.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 60-75
+native/crates/app/src/workbench/custom_editor_outline.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 258-262
+native/crates/app/src/workbench/editor_commands/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 69-88
+docs/workbench.md
+  s_82c29b6d359017::t_c3912c522d4ac4 72
+native/crates/app/src/extensions_model/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 181-201
+native/crates/app/src/workbench/quick_access/views.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 9,103,109,137,139,141
+.github/workflows/windows.yml
+  s_82c29b6d359017::t_c3912c522d4ac4 3,31,71,86,103,148,152,158,160-162,181-182,194,202,214-226,228-257
+AGENTS.md
+  s_82c29b6d359017::t_c3912c522d4ac4 45-50,63-109
+native/crates/app/src/workbench/view_panes.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 379-380,442-443,574,578,580
+native/crates/app/src/workbench/editor_view/fit_tabs.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 24
+port/extensions/language-pack-nb/translations/main.i18n.json
+  s_82c29b6d359017::t_c3912c522d4ac4 825-828,1223-1229,1547,1664-1668,1699-1701,1703,1711-1712,1714-1722,2199,2377-2379,3598,3638-3641,3723-3724,4071-4074,4817,4820,4867-4869,5787,6054-6056,6180-6181,7547-7550,7648,8337,8341-8348,8372-8373,8419-8427,8452-8457
+native/crates/app/src/webview/edit_context.js
+  s_82c29b6d359017::t_c3912c522d4ac4 2-5,293-304,310
+native/crates/app/src/workbench/image_carousel.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 50,56,209-234
+  s_82c29b6d359017::t_b68f94e7f23943 235-237
+native/crates/app/src/workbench/explorer_actions/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 1150-1169,1274
+native/crates/app/src/workbench/notebook_editor/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 168-189,347-351
+native/crates/app/src/shell_env.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 79,87,97,113-120,122,292-312
+  s_82c29b6d359017::t_3a85d397cfcc72 313
+native/crates/app/src/workbench/view_locations.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 12,289-290,462,516-520,641,643,670-671,684
+native/crates/app/src/workbench/view_containers/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 736-792
+native/crates/app/src/workbench/tree_view/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 84-102,513-537
+native/crates/app/src/workbench/editor_view/diff_editor_view.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 949-952,954-967
+port/tools/windows/sign.ps1
+  s_82c29b6d359017::t_c3912c522d4ac4 5-9,11,14,19-25
+native/crates/exthost/src/lib.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 35,43,45,245,252-253,259-296,349-365,367-556,558-570,572-642,657,659,681-686,688-690,693-698,701,704,716,729-750,758-759,765-778,784,788-794,843-853,857,861,877,987-989
+.agents/profiles/security.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-17
+native/crates/exthost/src/sign.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 97-100,120-133,177-182
+  s_82c29b6d359017::t_6427e93f59b3cf 183
+native/crates/app/src/workbench/document_highlights/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 121-135
+native/crates/app/src/workbench/terminal_scrollbar.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 55
+native/crates/app/src/workbench/quick_input_view.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 38-40,448-449,458
+port/extensions/language-pack-id/package.json
+  s_82c29b6d359017::t_c3912c522d4ac4 1-32
+port/tools/windows/release.test.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 16-22
+port/tools/linux/smoke
+  s_82c29b6d359017::t_c3912c522d4ac4 10
+native/crates/app/src/theme.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 249-253,260-273,275-279,2507-2538
+  s_82c29b6d359017::t_cb8b7229302873 2539
+native/crates/app/src/webview/linux.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 19,21,51-54,190-197,203-212,275,277-278,288-293,378-379,390-402,404-408,410,413-416,418-420,433-436,443,448-456,657-708,737-738,745,954-986,994-997,1001-1016,1064,1067-1069,1073-1074,1077,1079-1084,1087,1090,1093,1095,1132-1166,1198-1218
+  s_82c29b6d359017::t_cc91aa5c634d23 1219
+native/crates/app/src/workbench/quick_input_view/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 466-491
+native/crates/exthost/Cargo.toml
+  s_82c29b6d359017::t_c3912c522d4ac4 29-31
+native/crates/exthost/src/session.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 414
+native/crates/app/src/workbench/unusual_line_terminators/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 67-109
+native/crates/exthost/src/main_thread_files.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 6,42-46,52-54,109-110,126,128-131,143-158,256,318-321,714-793
+  s_82c29b6d359017::t_12114da483ca76 794-795
+native/crates/app/src/workbench/extension_features.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 257-258
+port/tools/ci/docs-check.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 3,98-106
+native/crates/app/src/workbench.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 77-78,396-397,774,837,839,884,1341-1342,1362-1363,1403-1407,1426,1639-1641,1644,1661,1663,1719,1745,1774,1810-1818,1824,1845,1872,1874,1961,2276,2494-2496
+port/tools/linux/AppImage.Dockerfile
+  s_82c29b6d359017::t_c3912c522d4ac4 1-8
+port/tools/linux/appimage
+  s_82c29b6d359017::t_c3912c522d4ac4 5,7,18,20-26
+docs/extension-host.md
+  s_82c29b6d359017::t_c3912c522d4ac4 10
+native/crates/app/src/workbench/auxiliary_windows.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 307,483-486,658-663
+native/crates/app/src/workbench/timeline_view/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 172
+native/crates/app/src/terminal/pty/conpty.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 2,15,29,38,46,51,63-71,78,85,87-88,107-108,111,143,146,148-158
+native/crates/app/src/workbench/add_tab.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 4-5,12,66-68
+native/crates/app/src/notebook/tests.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 77-84
+  s_82c29b6d359017::t_551fbbbe0b0bbf 76
+native/crates/app/src/workbench/editor_view/tab_wrap.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 6,17,252,286
+native/crates/config/src/lib.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 9
+native/crates/app/src/app_icon.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 60,73-99
+  s_82c29b6d359017::t_a993b7ba25439d 100
+native/crates/app/src/main_thread_status_bar.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 127,266-279
+  s_82c29b6d359017::t_656cb85f7a1274 280
+native/crates/app/src/workbench/editor_view/tab_scroll.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 5,16,111-112,117
+docs/testing.md
+  s_82c29b6d359017::t_c3912c522d4ac4 22
+.agents/workflows/batch.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-19
+native/crates/app/src/workbench/terminal_history.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 263,349,357
+native/crates/app/src/workbench/scroll_locking.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 42,47-49,133-150
+  s_82c29b6d359017::t_514418329dc2b9 151-153
+native/crates/app/src/extensions_model.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 563,566-568
+native/crates/app/src/workbench/keyboard.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 6,83-94,299,608-635,718
+native/crates/ghostty_vt/src/lib.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 9,217,276-277,311,344,347-371,396-406,413-415,462-475,497-498,505,508,518-554,592-596,685,704-711,721-724,726,801-807,810,843-916,918,929,946,951-952,961
+native/crates/app/src/menus.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 205-208,715-722,1221,1233-1236,1248-1249
+native/crates/app/src/workbench/preferences.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 103-106
+docs/packaging.md
+  s_82c29b6d359017::t_c3912c522d4ac4 37,64,80,82-84,135,158,172
+native/crates/app/src/workbench/panel.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 378,380,511-512,638-639,954-955
+native/crates/app/src/editor/minimap.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 562
+.github/PULL_REQUEST_TEMPLATE.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-25
+native/crates/exthost/src/zip.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 4,32-34,98-108,115-118,120-121,125-130,133,153-158,394-435
+port/tools/windows/release.ts
+  s_82c29b6d359017::t_c3912c522d4ac4 7-16,18-39
+native/crates/app/src/markdown.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 206-210
+native/crates/app/src/workbench/custom_editors.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 51,77,84-85,553-554,567-576,586-587,594,601-609,674-680,852-875,877,887-888,903-950,1640-1655
+native/crates/app/src/workbench/part_navigation.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 26-31
+port/tools/linux/check-appimage-window
+  s_82c29b6d359017::t_c3912c522d4ac4 1-27
+native/crates/app/src/workbench/activity_bar_menu.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 9
+port/tools/extensions/edit-context-check.swift
+  s_82c29b6d359017::t_c3912c522d4ac4 111-113
+README.md
+  s_82c29b6d359017::t_c3912c522d4ac4 30,32,34,38,40,58,65,70,72,84,98,100,104-121
+native/crates/app/src/workbench/scm_repositories_view.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 848,854,863-864
+site/src/desktop.tsx
+  s_82c29b6d359017::t_c3912c522d4ac4 10,15-17,23-25,150
+port/extensions/language-pack-vi/translations/main.i18n.json
+  s_82c29b6d359017::t_c3912c522d4ac4 827-830,1225-1231,1549,1666-1670,1701-1703,1705,1713-1714,1716-1724,2201,2379-2381,3600,3640-3643,3725-3726,4073-4076,4819,4822,4869-4871,5789,6056-6058,6182-6183,7549-7552,7650,8339,8343-8350,8374-8375,8421-8429,8454-8459
+native/crates/app/src/terminal/flow_control.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 1-281
+.agents/skills/rscode-team/SKILL.md
+  s_82c29b6d359017::t_c3912c522d4ac4 1-26
+native/crates/app/src/workbench/editor_view.rs
+  s_82c29b6d359017::t_c3912c522d4ac4 5,51,114-116,119-120,197,200,205,233,243-244,269,276,292-293,306,359,364,398,404-407,409,455,457-458,462,466,468-469,492,499,514,673-677,681,864,873,878,4362-4392,4394
+  s_82c29b6d359017::t_4708329cc5b0f7 4393
+ARCHITECTURE.md
+  s_82c29b6d359017::t_c3912c522d4ac4 20,26
+port/extensions/dotenv-intellisense/extension.js
+  s_82c29b6d359017::t_c3912c522d4ac4 18-19,24-28,43-52
+  s_82c29b6d359017::t_a1859d1064dfb5 53-54
+native/crates/app/src/icon_registry.json
+  s_82c29b6d359017::t_c3912c522d4ac4 2,4,7-11,40-62,69-85,90-97,102,107-108,122-124,126-183,185-194,196-200,202-244,247-248,254-258,260,262-263,265-268,270-279,282-287,292-293,297,299-300,302-303,307-308,310-316,318-327,329,334,344,360-381,390-420,425,427-430,436-481,484-491,497-501,504,506-511,514-519,521-527,533-537,539-547,549,551-583,585-586,589-606,612-613,620-622,627-642,645-647,649-651,653-660,689,701,704,707-712,714,716-717,733-756,771-774,779-783,787-795,797-803,810-814,816-835,841-857,859,861-866,871,874,878,880,888,892,895,898-905,921-922,927,932-943,945-956,959-961,963,965-1015,1018-1021,1026,1028,1033,1035,1037,1039-1040,1060-1061,1091,1093-1099,1107-1110,1116-1133,1135-1137,1140-1151,1153-1161,1180-1181,1183-1186,1194-1208
+native/Cargo.lock
+  s_82c29b6d359017::t_ff0be8ff40757c 2098
+native/vendor/README.md
+  s_82c29b6d359017::t_6bc1f4c7dcd886 5
+native/vendor/gpui-fast/Cargo.toml
+  s_82c29b6d359017::t_7831307ae48fa2 5,37
+native/vendor/gpui-fast/crates/gpui/src/key_dispatch.rs
+  s_82c29b6d359017::t_ed3a2df862317b 2102-2121
+native/vendor/gpui-fast/crates/gpui/src/platform.rs
+  s_82c29b6d359017::t_7d44bf8eb8f03f 2472-2482,2702-2723
+native/vendor/gpui-fast/crates/gpui_platform_macos/Cargo.toml
+  s_82c29b6d359017::t_6672fffae30ab6 1-70
+native/vendor/gpui-fast/crates/gpui_platform_macos/LICENSE-APACHE
+  s_82c29b6d359017::t_3317afbe598ed2 1
+native/vendor/gpui-fast/crates/gpui_platform_macos/README.md
+  s_82c29b6d359017::t_a8f425ea127547 1
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/display.rs
+  s_82c29b6d359017::t_3dc0356892f319 1-184
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/display_link.rs
+  s_82c29b6d359017::t_49bf9f9d268bf7 1-607
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/events.rs
+  s_82c29b6d359017::t_3d0e6303f3b1ee 1-579
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/anchored_popup.rs
+  s_82c29b6d359017::t_4816c76e66cd9d 1-589
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/anchored_popup_placement.rs
+  s_82c29b6d359017::t_d953520bcf92d6 1-366
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/composition.rs
+  s_82c29b6d359017::t_1cb754d242cd83 1-1378
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/composition_capture.rs
+  s_82c29b6d359017::t_d82fe84ee96e4c 1-310
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/composition_tests.rs
+  s_82c29b6d359017::t_32b9529e63ea14 1-126
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/marked_text.rs
+  s_82c29b6d359017::t_d253c9fc94a8b6 1-87
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/menu.rs
+  s_82c29b6d359017::t_e4019cca13181a 1-120
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/menu_tests.rs
+  s_82c29b6d359017::t_ffb9badbe5e805 1-472
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/missed_present.rs
+  s_82c29b6d359017::t_f71c0c7b39420f 1-31
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/mod.rs
+  s_82c29b6d359017::t_364142771bf407 1-16
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/popup_host/input.rs
+  s_82c29b6d359017::t_2fb922263172a1 1-517
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/popup_host/mod.rs
+  s_82c29b6d359017::t_7937edd12162e0 1-584
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/popup_host/room.rs
+  s_82c29b6d359017::t_156b6f24f93faa 1-115
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/fast/restart.rs
+  s_82c29b6d359017::t_8166123e82ae81 1-42
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/gpui_platform_macos.rs
+  s_82c29b6d359017::t_9f5f4c60a49767 1-130
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/keyboard.rs
+  s_82c29b6d359017::t_01b00f10f4b745 1-1508
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/pasteboard.rs
+  s_82c29b6d359017::t_18e9c103a24344 1-512
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/platform.rs
+  s_82c29b6d359017::t_3419974d4b7c68 1-1579
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/quick_look.rs
+  s_82c29b6d359017::t_eff72bd55af894 1-310
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/system_notifications.rs
+  s_82c29b6d359017::t_7f2dfa06a85341 1-412
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/window.rs
+  s_82c29b6d359017::t_c3f0dd686c97a3 1-4565
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/window/native_views.rs
+  s_82c29b6d359017::t_d731aa801d0f06 1-1666
+native/vendor/gpui-fast/crates/gpui_platform_macos/src/window_appearance.rs
+  s_82c29b6d359017::t_4fe376c74d9db6 1-36
+native/vendor/gpui-fast/crates/gpui_platform_windows/src/events.rs
+  s_82c29b6d359017::t_c8d6fac2460ab5 1439,1830-1835,2043-2067
+native/vendor/gpui-fast/crates/gpui_platform_windows/src/fast/frame_schedule.rs
+  s_82c29b6d359017::t_c6a99cb86ddbc8 65-70,72-73,81,94-96,101-111,176-177,179,329,338-381
+native/vendor/gpui-fast/crates/gpui_platform_windows/src/fast/minimize_restore.rs
+  s_82c29b6d359017::t_bbbefd4222668f 55
+native/vendor/gpui-fast/crates/gpui_platform_windows/src/fast/teardown.rs
+  s_82c29b6d359017::t_c2cbcfbab1146f 27-30,34-36,40,66,145-222
+native/vendor/gpui-fast/crates/gpui_platform_windows/src/platform.rs
+  s_82c29b6d359017::t_5786e7a6ffe75b 504-509,520,528,800
+native/vendor/gpui-fast/crates/gpui_platform_windows/src/window.rs
+  s_82c29b6d359017::t_90857199bffb06 405-406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6e91bbe865360fcce2dcc3446fba6c9ba8fee834",
+  "prompts": {},
+  "sessions": {
+    "s_82c29b6d359017": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7cfd3df1ffe8hrP3FMMrNnWBN",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "omarhassanelesawy <omarhassanelesawy@gmail.com>"
+    },
+    "s_fb00d28da9969e": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d769bca8bffeAx4r5jyG5V0I4R",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "omarhassanelesawy <omarhassanelesawy@gmail.com>"
+    }
+  }
+}
